@@ -152,7 +152,7 @@ for resource_type, count in summary['by_type'].items():
 print(f"\nBy Region:")
 for region, count in summary['by_region'].items():
     print(f"  {region}: {count}")
-```
+``````
 
 #### Example 3: Find Untagged Resources
 ```python
